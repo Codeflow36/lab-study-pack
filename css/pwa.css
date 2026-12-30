@@ -1,0 +1,5 @@
+/* Install hint and update bar: only used by the installable version. */
+#install { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 14px; padding: 14px 16px; background: #fff; color: #17181c; border: 2px solid #17181c; border-radius: 6px; }
+#install p { flex: 1 1 260px; margin: 0; }
+#update { position: fixed; z-index: 9; left: 16px; right: 16px; bottom: calc(16px + env(safe-area-inset-bottom, 0px)); max-width: 520px; margin-inline: auto; display: flex; gap: 12px; align-items: center; justify-content: space-between; padding: 12px 16px; background: #17181c; color: #fff; border: 2px solid #fff; border-radius: 8px; }
+#install[hidden], #update[hidden] { display: none; }
